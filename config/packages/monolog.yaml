@@ -1,0 +1,6 @@
+monolog:
+    handlers:
+        main:
+            type: service
+            id: App\Core\Logging\RedisHandler
+            level: debug
